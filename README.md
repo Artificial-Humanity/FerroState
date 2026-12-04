@@ -1,5 +1,9 @@
 # FerroState (`fl-state`)
 
+<p align="center">
+  <img src="docs/assets/ferrostate-hero.jpg" alt="FerroState agent memory illustration" width="100%" />
+</p>
+
 **Durable memory for coding agents: scoped memory, handoff snapshots, automatic git session checkpoints, weighted BM25 recall with sensitivity redaction, and a structural code index with a token-gain ledger.**
 
 FerroState is an independent sub-product of the [FerroLoop](https://github.com/Artificial-Humanity/FerroLoop) suite. It replaces hand-kept Markdown files (`MEMORY.md`, `STATE.md`) with entries in a local database that an agent can search under a token budget and that sync between machines.
